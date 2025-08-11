@@ -1,0 +1,44 @@
+.box1{
+    margin-top: 10px;
+    text-align: center;
+    background-color: green;
+    color: white;
+}
+
+.box{
+    border-radius: 2px ;
+
+}
+.lb3{
+    margin-top: 5px;
+}
+.lb4{
+    margin-top: 5px; 
+    padding: 10px;
+}
+
+button{
+    color: aliceblue;
+    background-color: green;
+}
+.img{
+    margin-top: 5px;
+   
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.th{
+    border: solid gray 2px;
+}
+
+.ohh{
+    width: 100%;
+}
+
+.last{
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+}
